@@ -67,7 +67,7 @@ TEST  -> MAE: 2.6474 | RMSE: 7.9081 | R2: 0.3801
 
 ## How to Reproduce
 ```bash
-git clone <your-repo-url>
-cd <your-repo-folder>
+git clone https://github.com/ajayarora1996/Planetary-Defense-Analytics
+cd Planetary-Defense-Analytics
 pip install -r requirements.txt
 streamlit run PD_app.py
